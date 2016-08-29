@@ -1,6 +1,6 @@
 Welcome to the ebookcoin wiki!
 
 
-[Install](./install_en)
+[Install](./install)
 
-[安装](./install_zh)
+[安装](./安装)
