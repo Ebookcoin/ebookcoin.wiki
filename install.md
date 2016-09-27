@@ -11,55 +11,61 @@ Ebookcoin is a decentralized application for eBook-writing and copyright-protect
 Install essentials:
 
 ```
-sudo apt-get update
-sudo apt-get install curl build-essential python
+$ sudo apt-get update
+$ sudo apt-get install curl build-essential python
 ```
 
 Install SQLite3 (version 3.8.2):
 
 ```
-apt-get install -y sqlite3
+$ apt-get install -y sqlite3
 ```
 
 Install Node.js (version 0.12.x) + npm:
 
 ```
-curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash
-nvm install 0.12.14
+$ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash
+$ nvm install 0.12.15
+```
+
+Clone Ebookcoin：
+
+```
+$ git clone https://github.com/Ebookcoin/ebookcoin.git
 ```
 
 Install grunt-cli (globally):
 
 ```
-npm install grunt-cli -g
+$ npm install grunt-cli -g
 ```
 
 Install bower (globally):
 
 ```
-npm install bower -g
+$ npm install bower -g
 ```
 
 Install node modules:
 
 ```
-npm install
+$ npm install
 ```
 
 Load git submodules ([client](https://github.com/Ebookcoin/client) and [ebookcoin-js](https://github.com/Ebookcoin/ebookcoin-js))，[Error: Permission denied (publickey)?](https://help.github.com/articles/error-permission-denied-publickey/):
 
 ```
-git submodule init
-git submodule update
+$ git submodule init
+$ git submodule update
 ```
 
 Build the user-interface:
 
 ```
-cd public
-npm install
-bower install
-grunt release
+$ cd public
+$ npm install
+$ bower install
+$ grunt release
 ```
 
 ## Launch
@@ -67,13 +73,13 @@ grunt release
 To launch Ebookcoin:
 
 ```
-node app.js
+$ node app.js
 ```
 
 **NOTE:** The **port**, **address** and **config-path** can be overridden by providing the relevant command switch:
 
 ```
-node app.js -p [port] -a [address] -c [config-path]
+$ node app.js -p [port] -a [address] -c [config-path]
 ```
 
 ## Tests
@@ -83,20 +89,20 @@ Before running any tests, please ensure Ebookcoin is configured to run on a loca
 Install mocha (globally):
 
 ```
-npm install mocha -g
+$ npm install mocha -g
 ```
 
 Run the test suite:
 
 ```
-npm test
+$ npm test
 ```
 
 Run individual tests:
 
 ```
-mocha test/lib/accounts.js
-mocha test/lib/transactions.js
+$ mocha test/lib/accounts.js
+$ mocha test/lib/transactions.js
 ```
 
 ## License
