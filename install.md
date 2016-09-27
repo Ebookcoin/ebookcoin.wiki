@@ -28,12 +28,6 @@ $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh |
 $ nvm install 0.12.15
 ```
 
-Clone Ebookcoin：
-
-```
-$ git clone https://github.com/Ebookcoin/ebookcoin.git
-```
-
 Install grunt-cli (globally):
 
 ```
@@ -46,9 +40,16 @@ Install bower (globally):
 $ npm install bower -g
 ```
 
+Clone ebookcoin：
+
+```
+$ git clone https://github.com/Ebookcoin/ebookcoin.git
+```
+
 Install node modules:
 
 ```
+$ cd ebookcoin
 $ npm install
 ```
 
