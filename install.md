@@ -4,30 +4,42 @@
 
 Ebookcoin is a decentralized application for eBook-writing and copyright-protection powered by the next-generation Crypto Currency. For more information please refer to our website: http://ebookchain.org/.
 
-## Installation
+## System Environment
 
-**NOTE:** The following is applicable to: **Ubuntu 14.04 (LTS) - x86_64**.
+#### Ubuntu 14.04 (LTS) - x86_64
 
 Install essentials:
-
 ```
 $ sudo apt-get update
 $ sudo apt-get install curl build-essential python
 ```
 
 Install SQLite3 (version 3.8.2):
-
 ```
 $ apt-get install -y sqlite3
 ```
 
-Install Node.js (version 0.12.x) + npm:
-
+Install Node.js (version 4.6.2) + npm:
 ```
 $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh | bash
-$ nvm install 0.12.15
+$ nvm install 4.6.2
 ```
 
+#### MAC OSX (>=10.9)
+
+Install Homebrew
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+Install SQLite3:
+```
+brew install sqlite3
+```
+
+Install Node.js (version 4.6.2) + npm via the macOS installer, [download](https://nodejs.org/download/release/v4.6.2/node-v4.6.2.pkg)
+
+## Installation
 Install grunt-cli (globally):
 
 ```
